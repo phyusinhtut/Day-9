@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <header class="p-4 shadow-sm fixed w-full bg-white top-0 left-0">
+        <div class="flex justify-between">
+            <div class="flex gap-4">
+                <span id="bar"><i class="fa fa-bars"></i></span>
+                <h1 class="text-orange text-xl font-Dancing"><a href="#">DashBoard</a></h1>
+            </div>
+            <div>
+                <ul class="flex gap-8">
+                    <li class="group">
+                        <a href="#"><i class="fa fa-envelope"></i></a>
+                        <ul class="ul-links">
+                            <li><a href="#">Link 1</a></li>
+                            <li><a href="#">Link 2</a></li>
+                            <li><a href="#">Link 3</a></li>
+                        </ul>
+                    </li>
+                    <li class="group">
+                        <a href="#"><i class="fa fa-bell"></i></a>
+                        <ul class="ul-links right-[70px]">
+                            <li><a href="#">Link 1</a></li>
+                            <li><a href="#">Link 2</a></li>
+                            <li><a href="#">Link 3</a></li>
+                        </ul>
+                    </li>
+                    <li class="group">
+                        <a href="#"><i class="fa fa-user"></i></a>
+                        <ul class="ul-links right-[18px]">
+                            <li><a href="#">Link 1</a></li>
+                            <li><a href="#">Link 2</a></li>
+                            <li><a href="#">Link 3</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+    <main class="flex mt-[60px]">
+        <aside id="aside-bar">
+            <ul class="*:mb-4">
+                <li><a href="index.html"><i class="fa-solid fa-chart-simple"></i> Home</a></li>
+                <li><a href="#"><i class="fa-solid fa-table-list"></i> Table</a></li>
+                <li><a href="products.html"><i class="fa-solid fa-table-list"></i> Products</a></li>
+                <li><a href="faq.html"><i class="fa-solid fa-table"></i> FAQ</a></li>
+                <li><a href="contact.html"><i class="fa-solid fa-table"></i> Contact</a></li>
+                <li><a href="#"><i class="fa-solid fa-chart-simple"></i> Blogs</a></li>
+                <li><a href="#"><i class="fa-solid fa-chart-simple"></i> Services</a></li>
+            </ul>
+        </aside>
+        <div id="main-content">
+            <div class="content-inner p-4">
+                <h1 class="text-2xl my-5">Products</h1>
+                <div class="card-section grid grid-cols-4 gap-4 text-center">
+                    <div class="item border border-black p-3">
+                        <img src="./assets/images/mascara.jfif" alt="Mascara">
+                        <p class="text-blue my-5 font-bold">Essence Mascara Lash Princess</p>
+                        <p>The Essence Mascara Lash Princess is a 
+                            popular mascara known for its volumizing
+                            and lengthening effect.
+                        </p>
+                    </div>
+                    <div class="item border border-black p-3">
+                        <img src="./assets/images/eyeshadow.jfif" alt="Eyeshadow">
+                        <p class="text-blue my-5 font-bold">Eyeshadow Palette with Mirror</p>
+                        <p>The Eyeshadow palette with Mirror offers
+                            a versatile range of eyeshadow shades
+                            for creating stunning...
+                        </p>
+                    </div>
+                    <div class="item border border-black p-3">
+                        <img src="./assets/images/powder.jfif" alt="Powder">
+                        <p class="text-blue my-5 font-bold">Powder Canister</p>
+                        <p>The Powder Canister is a finely milled Setting
+                            powder designed to set makeup and control shine.
+                        </p>
+                    </div>
+                    <div class="item border border-black p-3">
+                        <img src="./assets/images/lipstick.jfif" alt="Lipstick">
+                        <p class="text-blue my-5 font-bold">Red Lipstick</p>
+                        <p>The Red Lipstick is a classic and bold choice for adding
+                            a pop of color to your lips. With a creamy...
+                        </p>
+                    </div>
+                    <div class="item border border-black p-3">
+                        <img src="./assets/images/nail.jfif" alt="Nail Polish">
+                        <p class="text-blue my-5 font-bold">Red Nail Polish</p>
+                        <p>The Red Nail Polish offers a rich and glossy red hue for vibrant and polished nails.
+                            With a quick-dr...
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <footer class="bg-gray text-black p-4 flex justify-between">
+                <p>@Right 2024</p>
+                <ul class="flex gap-6">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Condition</a></li>
+                </ul>
+            </footer>
+        </div>
+    </main>
+    <script>
+        document.addEventListener('DOMContentLoaded',function(){
+            let bar = document.getElementById('bar');
+            let aside = document.getElementById('aside-bar');
+            let content = document.getElementById('main-content');
+
+            bar.addEventListener('click',function(){
+                aside.classList.toggle('active');
+                content.classList.toggle('active');
+            })
+        })
+    </script>
+</body>
+</html>

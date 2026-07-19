@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <header class="p-4 shadow-sm fixed w-full bg-white top-0 left-0">
+        <div class="flex justify-between">
+            <div class="flex gap-4">
+                <span id="bar"><i class="fa fa-bars"></i></span>
+                <h1 class="text-orange text-xl font-Dancing"><a href="#">DashBoard</a></h1>
+            </div>
+            <div>
+                <ul class="flex gap-8">
+                    <li class="group">
+                        <a href="#"><i class="fa fa-envelope"></i></a>
+                        <ul class="ul-links">
+                            <li><a href="#">Link 1</a></li>
+                            <li><a href="#">Link 2</a></li>
+                            <li><a href="#">Link 3</a></li>
+                        </ul>
+                    </li>
+                    <li class="group">
+                        <a href="#"><i class="fa fa-bell"></i></a>
+                        <ul class="ul-links right-[70px]">
+                            <li><a href="#">Link 1</a></li>
+                            <li><a href="#">Link 2</a></li>
+                            <li><a href="#">Link 3</a></li>
+                        </ul>
+                    </li>
+                    <li class="group">
+                        <a href="#"><i class="fa fa-user"></i></a>
+                        <ul class="ul-links right-[18px]">
+                            <li><a href="#">Link 1</a></li>
+                            <li><a href="#">Link 2</a></li>
+                            <li><a href="#">Link 3</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+    <main class="flex mt-[60px]">
+        <aside id="aside-bar">
+            <ul class="*:mb-4">
+                <li><a href="index.html"><i class="fa-solid fa-chart-simple"></i> Home</a></li>
+                <li><a href="#"><i class="fa-solid fa-table-list"></i> Table</a></li>
+                <li><a href="products.html"><i class="fa-solid fa-table-list"></i> Products</a></li>
+                <li><a href="faq.html"><i class="fa-solid fa-table"></i> FAQ</a></li>
+                <li><a href="contact.html"><i class="fa-solid fa-table"></i> Contact</a></li>
+                <li><a href="#"><i class="fa-solid fa-chart-simple"></i> Blogs</a></li>
+                <li><a href="#"><i class="fa-solid fa-chart-simple"></i> Services</a></li>
+            </ul>
+        </aside>
+        <div id="main-content">
+            <div class="content-inner p-4">
+               <h1 class="my-5 text-2xl">Profile</h1>
+               <div class="p-4 shadow-md">
+                    <ul class="flex gap-8 border-b border-gray *:pb-3">
+                        <li class="border-b border-orange text-orange"><a href="#">Overview</a></li>
+                        <li><a href="#">Setting</a></li>
+                        <li><a href="#">Change Password</a></li>
+                    </ul>
+                    <div id="description" class="mt-3">
+                        <h2>Overview Content</h2>
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Excepturi adipisci odit voluptas provident deleniti recusandae obcaecati officiis corrupti? Voluptatem fugit vero nobis debitis sed optio possimus ducimus iure cupiditate enim.</p>
+                    </div>
+               </div>                
+            </div>
+            <footer class="bg-gray text-black p-4 flex justify-between">
+                <p>@Right 2024</p>
+                <ul class="flex gap-6">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Condition</a></li>
+                </ul>
+            </footer>
+        </div>
+    </main>
+    <script>
+        document.addEventListener('DOMContentLoaded',function(){
+            let bar = document.getElementById('bar');
+            let aside = document.getElementById('aside-bar');
+            let content = document.getElementById('main-content');
+
+            bar.addEventListener('click',function(){
+                aside.classList.toggle('active');
+                content.classList.toggle('active');
+            })
+        })
+    </script>
+</body>
+</html>

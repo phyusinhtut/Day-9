@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --Lato : 'Lato';
+    --Dancing : 'Dancing Script';
+    --Poppins : 'Poppins';
+    --black : #212121;
+    --white : #fff;
+    --orange : #ff9933;
+    --gray : #ddd;
+    --blue : #00f;
+    --red : #f00;
+
+}
+@layer base {
+    body {
+        @apply font-Poppins text-base text-black bg-white;
+    }
+    h1,h2,h3,h4,h5,h6 {
+        @apply font-Lato font-bold;
+    }
+
+}
+@layer components {
+    aside {
+        @apply bg-black text-white h-custom-height w-1/5 p-4 fixed left-0 overflow-y-auto;
+    }
+    aside.active {
+        @apply -left-1/2;
+    }
+    #main-content {
+        @apply h-custom-height w-4/5 ml-[20%] flex flex-col justify-between;
+    }
+    #main-content.active {
+        @apply w-full ml-0;
+    }
+    .ul-links {
+        @apply w-40 bg-gray absolute right-[122px] top-[40px] hidden group-hover:block *:py-2 *:pl-3 *:border-b border-gray;
+    }
+    #input-box {
+        @apply p-3 border border-gray w-full;
+    }
+    .card {
+        @apply flex justify-between bg-blue text-white p-3;
+    }
+    .desc {
+        @apply p-3 border border-gray;
+    }
+    #desc-box.active {
+        @apply block;
+    }
+   
+    
+}

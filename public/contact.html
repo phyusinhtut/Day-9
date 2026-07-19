@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <header class="p-4 shadow-sm fixed w-full bg-white top-0 left-0">
+        <div class="flex justify-between">
+            <div class="flex gap-4">
+                <span id="bar"><i class="fa fa-bars"></i></span>
+                <h1 class="text-orange text-xl font-Dancing"><a href="#">DashBoard</a></h1>
+            </div>
+            <div>
+                <ul class="flex gap-8">
+                    <li class="group">
+                        <a href="#"><i class="fa fa-envelope"></i></a>
+                        <ul class="ul-links">
+                            <li><a href="#">Link 1</a></li>
+                            <li><a href="#">Link 2</a></li>
+                            <li><a href="#">Link 3</a></li>
+                        </ul>
+                    </li>
+                    <li class="group">
+                        <a href="#"><i class="fa fa-bell"></i></a>
+                        <ul class="ul-links right-[70px]">
+                            <li><a href="#">Link 1</a></li>
+                            <li><a href="#">Link 2</a></li>
+                            <li><a href="#">Link 3</a></li>
+                        </ul>
+                    </li>
+                    <li class="group">
+                        <a href="#"><i class="fa fa-user"></i></a>
+                        <ul class="ul-links right-[18px]">
+                            <li><a href="#">Link 1</a></li>
+                            <li><a href="#">Link 2</a></li>
+                            <li><a href="#">Link 3</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+    <main class="flex mt-[60px]">
+        <aside id="aside-bar">
+            <ul class="*:mb-4">
+                <li><a href="index.html"><i class="fa-solid fa-chart-simple"></i> Home</a></li>
+                <li><a href="#"><i class="fa-solid fa-table-list"></i> Table</a></li>
+                <li><a href="products.html"><i class="fa-solid fa-table-list"></i> Products</a></li>
+                <li><a href="faq.html"><i class="fa-solid fa-table"></i> FAQ</a></li>
+                <li><a href="contact.html"><i class="fa-solid fa-table"></i> Contact</a></li>
+                <li><a href="#"><i class="fa-solid fa-chart-simple"></i> Blogs</a></li>
+                <li><a href="#"><i class="fa-solid fa-chart-simple"></i> Services</a></li>
+            </ul>
+        </aside>
+        <div id="main-content">
+            <div class="content-inner">
+                <h1 class="pl-5 text-2xl my-5">Form</h1>
+                <div class="flex justify-center gap-5 px-5">
+                    <div class="w-1/2 grid grid-cols-2 gap-2">
+                        <div class="border-gray border p-3">
+                            <i class="fa-solid fa-location-dot text-blue"></i>
+                            <h2 class="text-blue my-3">Address</h2>
+                            <p>A108 Adam Street, New York, NY 535022</p>
+                        </div>
+                        <div class="border-gray border p-3">
+                            <i class="fa-solid fa-location-dot text-blue"></i>
+                            <h2 class="text-blue my-3">Address</h2>
+                            <p>A108 Adam Street, New York, NY 535022</p>
+                        </div>
+                        <div class="border-gray border p-3">
+                            <i class="fa-solid fa-location-dot text-blue"></i>
+                            <h2 class="text-blue my-3">Address</h2>
+                            <p>A108 Adam Street, New York, NY 535022</p>
+                        </div>
+                        <div class="border-gray border p-3">
+                            <i class="fa-solid fa-location-dot text-blue"></i>
+                            <h2 class="text-blue my-3">Address</h2>
+                            <p>A108 Adam Street, New York, NY 535022</p>
+                        </div>
+                    </div>
+                    <div class="border border-gray shadow-md w-1/2 p-4">
+                        <form class="flex flex-col gap-4">
+                            <div class="flex gap-2">
+                                <input id="input-box" type="text" placeholder="Your Name">
+                                <input id="input-box" type="email" placeholder="Your Email">
+                            </div>
+                            <input id="input-box" type="text" placeholder="Your Subject">
+                            <textarea id="input-box" placeholder="Message"></textarea>
+                            <a class="w-40 text-white bg-blue text-center py-3 m-auto" href="#">Send Message</a>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <footer class="bg-gray text-black p-4 flex justify-between">
+                <p>@Right 2024</p>
+                <ul class="flex gap-6">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Condition</a></li>
+                </ul>
+            </footer>
+        </div>
+    </main>
+    <script>
+        document.addEventListener('DOMContentLoaded',function(){
+            let bar = document.getElementById('bar');
+            let aside = document.getElementById('aside-bar');
+            let content = document.getElementById('main-content');
+
+            bar.addEventListener('click',function(){
+                aside.classList.toggle('active');
+                content.classList.toggle('active');
+            })
+        })
+    </script>
+</body>
+</html>
